@@ -1,0 +1,83 @@
+* {
+  margin: 0;
+  padding: 0;
+  user-select: none;
+  text-align: center;
+}
+
+#questionNumbers {
+  position: absolute;
+  bottom: 480;
+  right: 400;
+}
+
+#moveButtons {
+  position: absolute;
+  bottom: 100;
+  right: 500;
+}
+
+#prevButton,
+#nextButton {
+  border: 3px solid black;
+  background-color: white;
+  border-radius: 7px;
+  width: 130px;
+  height: 50px;
+}
+
+#notifyExit {
+  padding: 10px;
+  border: 5px solid black;
+  border-radius: 10px;
+  width: 180px;
+  height: 100px;
+  position: absolute;
+  bottom: 300;
+  right: 530;
+  display: none;
+}
+
+#accept,
+#decline {
+  border: 3px solid black;
+  border-radius: 10px;
+  background-color: white;
+  width: 60px;
+  transition:
+    background-color 0.5s ease,
+    box-shadow 0.5s ease;
+}
+
+#accept:hover {
+  background-color: limegreen;
+  box-shadow: 10px;
+}
+
+#decline:hover {
+  background-color: orangered;
+  box-shadow: 10px;
+}
+
+#backButtonFromZone {
+  position: absolute;
+  border: 3px solid black;
+  background-color: white;
+  border-radius: 7px;
+  bottom: 8;
+  left: 8;
+  width: 130px;
+  height: 50px;
+  transition:
+    background-color 0.5s ease,
+    box-shadow 0.5s ease;
+}
+
+#backButtonFromZone:hover {
+  background-color: royalblue;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+#backText {
+  font-size: 25px;
+}

@@ -1,0 +1,296 @@
+* {
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  font-family: Lato;
+  user-select: none;
+}
+
+button {
+  border: none;
+  background-color: white;
+}
+
+p {
+  transition:
+    transform 0.5s ease,
+    box-shadow 0.5s ease;
+}
+
+p:hover {
+  transform: scale(1.2);
+}
+
+#headerMain {
+  margin: 10px;
+  font-family: Futura;
+}
+
+.batch1 {
+  display: flex;
+  gap: 33px;
+  padding-bottom: 10px;
+}
+
+.calcImage {
+  width: 400;
+  height: 200;
+  background-image: url("../misc/60f732cbe23b2c4ec7915af4_what-is-calculus.jpg");
+  background-size: cover;
+  background-position: center;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 30px;
+  border: 3px solid black;
+  border-radius: 10px;
+  color: black;
+  line-height: 200px;
+}
+
+.statsImage {
+  width: 400;
+  height: 200;
+  background-image: url("../misc/download.png");
+  background-size: cover;
+  background-position: center;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 30px;
+  border: 3px solid black;
+  border-radius: 10px;
+  color: black;
+  line-height: 200px;
+}
+
+.batch2 {
+  display: flex;
+  gap: 33px;
+  padding-bottom: 10px;
+}
+
+.mechImage {
+  width: 400;
+  height: 200;
+  background-image: url("../misc/download (3).jpeg");
+  background-size: cover;
+  background-position: center;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 30px;
+  border: 3px solid black;
+  border-radius: 10px;
+  color: black;
+  line-height: 200px;
+}
+
+.emImage {
+  width: 400;
+  height: 200;
+  background-image: url("../misc/download (1).jpeg");
+  background-size: cover;
+  background-position: center;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 30px;
+  border: 3px solid black;
+  border-radius: 10px;
+  color: black;
+  line-height: 200px;
+}
+
+.usImage {
+  width: 400;
+  height: 200;
+  background-image: url("../misc/download.jpeg");
+  background-size: cover;
+  background-position: center;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 30px;
+  border: 3px solid black;
+  border-radius: 10px;
+  color: white;
+  line-height: 200px;
+}
+
+.batch3 {
+  display: flex;
+  gap: 33px;
+  padding-bottom: 10px;
+}
+
+.chemImage {
+  width: 400;
+  height: 200;
+  background-image: url("../misc/images.jpeg");
+  background-size: cover;
+  background-position: center;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 30px;
+  border: 3px solid black;
+  border-radius: 10px;
+  color: white;
+  line-height: 200px;
+}
+
+.phys1Image {
+  width: 400;
+  height: 200;
+  background-image: url("../misc/672f46420dea.jpg");
+  background-size: cover;
+  background-position: center;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 30px;
+  border: 3px solid black;
+  border-radius: 10px;
+  color: black;
+  line-height: 200px;
+}
+
+.langImage {
+  width: 400;
+  height: 200;
+  background-image: url("../misc/download (4).jpeg");
+  background-size: cover;
+  background-position: center;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 30px;
+  border: 3px solid black;
+  border-radius: 10px;
+  color: white;
+  line-height: 200px;
+}
+
+.batch4 {
+  display: flex;
+  gap: 33px;
+  padding-bottom: 10px;
+}
+
+.phys2Image {
+  width: 400;
+  height: 200;
+  background-image: url("../misc/images.png");
+  background-size: cover;
+  background-position: center;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 30px;
+  border: 3px solid black;
+  border-radius: 10px;
+  color: black;
+  line-height: 200px;
+}
+
+.litImage {
+  width: 400;
+  height: 200;
+  background-image: url("../misc/download (5).jpeg");
+  background-size: cover;
+  background-position: center;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 30px;
+  border: 3px solid black;
+  border-radius: 10px;
+  color: white;
+  line-height: 200px;
+}
+
+.worldImage {
+  width: 400;
+  height: 200;
+  background-image: url("../misc/download (6).jpeg");
+  background-size: cover;
+  background-position: center;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 30px;
+  border: 3px solid black;
+  border-radius: 10px;
+  color: black;
+  line-height: 200px;
+}
+
+.batch5 {
+  display: flex;
+  gap: 33px;
+  padding-bottom: 10px;
+}
+
+.satImage {
+  width: 400;
+  height: 200;
+  background-image: url("../misc/download (2).png");
+  background-size: cover;
+  background-position: center;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 30px;
+  border: 3px solid black;
+  border-radius: 10px;
+  color: black;
+  line-height: 200px;
+}
+
+.actImage {
+  width: 400;
+  height: 200;
+  background-image: url("../misc/download (7).jpeg");
+  background-size: cover;
+  background-position: center;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 30px;
+  border: 3px solid black;
+  border-radius: 10px;
+  color: black;
+  line-height: 200px;
+}
+
+.soonImage {
+  width: 400;
+  height: 200;
+  background-size: cover;
+  background-color: black;
+  background-position: center;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 30px;
+  border: 3px solid black;
+  border-radius: 10px;
+  color: white;
+  line-height: 200px;
+}
+
+.settingsCog {
+  position: fixed;
+  right: 10;
+  bottom: 10;
+  width: 55px;
+  height: 47px;
+  border: 3px solid black;
+  border-radius: 10px;
+  transition: border 1.5s ease;
+}
+
+.settingsCog:hover {
+  border: 3px solid white;
+}

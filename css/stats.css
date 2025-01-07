@@ -1,0 +1,60 @@
+* {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  user-select: none;
+}
+
+#mainHeader {
+  padding: 15px;
+}
+
+#startContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+#startButton {
+  border: 3px solid black;
+  background-color: white;
+  border-radius: 7px;
+  width: 200px;
+  height: 70px;
+  transition:
+    background-color 0.5s ease,
+    box-shadow 0.5s ease;
+  font-size: 25px;
+}
+
+#startButton:hover {
+  background-color: yellowgreen;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+#backButton {
+  position: absolute;
+  border: 3px solid black;
+  background-color: white;
+  border-radius: 7px;
+  bottom: 8;
+  left: 8;
+  width: 130px;
+  height: 50px;
+  transition:
+    background-color 0.5s ease,
+    box-shadow 0.5s ease;
+}
+
+#backButton:hover {
+  background-color: royalblue;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+#backText {
+  font-size: 25px;
+}

@@ -1,0 +1,126 @@
+<!DOCTYPE >
+<html>
+  <head>
+    <link rel="stylesheet" href="../css/settings.css" />
+  </head>
+  <header><h1 id="mainHeader">Settings</h1></header>
+  <body>
+    <div class="timer">
+      <p id="timerParagraph">
+        Timer <input id="timerCheckBox" type="checkbox" />
+      </p>
+      <div id="timer2">
+        <p id="timerInputs">
+          <input
+            id="amountOfTimerHrs"
+            type="number"
+            maxlength="2"
+            min="1"
+            oninput="if(this.value.length > 2) this.value = this.value.slice(0, 2);"
+          />
+          :
+          <input
+            id="amountOfTimerMins"
+            type="number"
+            maxlength="2"
+            min="1"
+            max="60"
+            oninput="if(this.value.length > 2) this.value = this.value.slice(0, 2);"
+          />
+        </p>
+        <script>
+          const amountOfTimerHrs = document.getElementById("amountOfTimerHrs");
+          const amountOfTimerMins =
+            document.getElementById("amountOfTimerMins");
+
+          amountOfTimerHrs.addEventListener("keypress", function (e) {
+            const char = e.key;
+            const value = this.value;
+
+            if (!/^[0-9]$/.test(char)) {
+              e.preventDefault(); // Block non-numeric characters
+              return;
+            }
+
+            if (value === "" && char === "0") {
+              e.preventDefault();
+            }
+          });
+
+          amountOfTimerHrs.addEventListener("input", function () {
+            this.value = this.value.replace(/[^0-9]/g, "");
+
+            if (this.value.startsWith("0") && this.value.length > 1) {
+              this.value = this.value.replace(/^0+/, "");
+            }
+          });
+
+          amountOfTimerMins.addEventListener("keypress", function (e) {
+            const char = e.key;
+            const value = this.value;
+
+            if (!/^[0-9]$/.test(char)) {
+              e.preventDefault(); // Block non-numeric characters
+              return;
+            }
+
+            if (value === "" && char === "0") {
+              e.preventDefault();
+            }
+          });
+
+          amountOfTimerMins.addEventListener("input", function () {
+            this.value = this.value.replace(/[^0-9]/g, "");
+
+            if (this.value.startsWith("0") && this.value.length > 1) {
+              this.value = this.value.replace(/^0+/, "");
+            }
+          });
+        </script>
+      </div>
+    </div>
+    <div class="questions">
+      <p>
+        Question Count:
+        <input
+          id="questionCount"
+          type="number"
+          maxlength="3"
+          min="1"
+          oninput="if(this.value.length > 3) this.value = this.value.slice(0, 3);"
+        />
+      </p>
+      <script>
+        const questionCount = document.getElementById("questionCount");
+
+        questionCount.addEventListener("keypress", function (e) {
+          const char = e.key;
+          const value = this.value;
+
+          if (!/^[0-9]$/.test(char)) {
+            e.preventDefault(); // Block non-numeric characters
+            return;
+          }
+
+          if (value === "" && char === "0") {
+            e.preventDefault();
+          }
+        });
+
+        questionCount.addEventListener("input", function () {
+          this.value = this.value.replace(/[^0-9]/g, "");
+
+          if (this.value.startsWith("0") && this.value.length > 1) {
+            this.value = this.value.replace(/^0+/, "");
+          }
+        });
+      </script>
+    </div>
+  </body>
+  <footer>
+    <div id="tesingsomething2">
+      <button id="backButton"><p id="backText">Back</p></button>
+    </div>
+  </footer>
+  <script src="../scripts/settings.js"></script>
+</html>
